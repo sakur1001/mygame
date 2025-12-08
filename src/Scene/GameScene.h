@@ -1,8 +1,12 @@
 #pragma once
 #include "Scene/IScene.h"
-#include "Graphics/Texture.h"
-#include "Graphics/Camera2D.h"
+
 #include <memory>
+class Texture;
+class Camera2D;
+class TileMap;
+
+
 
 class GameScene : public IScene
 {
@@ -34,7 +38,7 @@ private:
 
 
     std::unique_ptr<Camera2D> camera;      // Па»ъ
-    
+    std::unique_ptr<TileMap> tileMap;
     const int FRAME_W = 64;
     const int FRAME_H = 64;
   

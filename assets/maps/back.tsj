@@ -1,0 +1,14 @@
+{ "columns":13,
+ "image":"..\/tiles\/map.png",
+ "imageheight":192,
+ "imagewidth":832,
+ "margin":0,
+ "name":"back",
+ "spacing":0,
+ "tilecount":39,
+ "tiledversion":"1.11.2",
+ "tileheight":64,
+ "tilewidth":64,
+ "type":"tileset",
+ "version":"1.10"
+}

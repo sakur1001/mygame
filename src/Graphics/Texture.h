@@ -12,7 +12,10 @@ public:
     void Draw(SDL_Renderer* renderer, SDL_Rect dst);*/
     void Draw(SDL_Renderer* renderer, const SDL_Rect& src, SDL_FRect dst);
     void Draw(SDL_Renderer* renderer, const SDL_Rect& src, SDL_Rect dst);
-private:
+
+
     SDL_Texture* tex = nullptr;
+private:
+   
     int w = 0, h = 0;
 };
