@@ -1,2 +1,0 @@
-D:\vscode\code\mygame\x64\Debug\SDL2d.dll
-D:\vscode\code\mygame\mygame\x64\Debug\mygame.vcxproj.Up2Date
